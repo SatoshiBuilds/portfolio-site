@@ -9,10 +9,10 @@
   "author": "Michael Batelka",
   "license": "ISC",
   "dependencies": {
-    "@sendgrid/mail": "^6.5.3",
-    "body-parser": "^1.19.0",
+    "@sendgrid/mail": "^8.1.6",
+    "body-parser": "^2.3.0",
     "cors": "^2.8.5",
-    "express": "^4.17.1",
+    "express": "^5.2.1",
     "nodemon": "^2.0.2",
     "sendgrid": "^5.2.3"
   }
